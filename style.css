@@ -1,0 +1,86 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(103, 103, 217);
+}
+
+#navbar{
+    background-color: rgb(168, 203, 234);
+    margin:100px 300px ;
+    height:500px;
+    max-width:900px;
+    border-radius: 20px;
+    padding:15px ;
+    display: flex;
+    justify-content: space-around;
+    align-items:flex-start; 
+    padding: 50px; 
+}
+
+form{
+   display: inline-block;
+}
+
+#title{
+    background-color: pink;
+    display: flex;
+    justify-content:space-evenly;
+    align-items:flex-start;
+    gap:15px;
+     
+}
+
+.logo{
+    height:40px;
+    width:40px;
+}
+
+button{
+    background-color: rgb(28, 28, 54);
+    height:30px;
+    width:110px;
+    border-radius: 20px;
+    cursor: pointer;
+    color:white;
+    font-weight: bolder;
+    transition: all 0.3s ease;
+}
+
+button:hover{
+    transform: translateY(-2px);
+    background-color:rgb(84, 84, 128) ;
+    border:2px solid black;
+}
+
+.name{
+    font-weight: bold;
+    height:30px;
+    width:210px;
+    border:2px solid black;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#help{
+    padding:20px 20px;
+} 
+
+#sign-in{
+    height:300px;
+    width:300px; 
+    transition: all 0.3s ease;
+    border-radius: 20px;
+}
+
+#sign-in:hover{
+    transform: translateY(2px);
+    border:3px solid blue;
+}
+#forgetPassword:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+}
