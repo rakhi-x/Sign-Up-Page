@@ -10,28 +10,28 @@ body{
 
 #navbar{
     background-color: rgb(168, 203, 234);
-    margin:100px 300px ;
-    height:500px;
-    max-width:900px;
+    width: 90%;
+    max-width: 900px;
+    margin: 100px auto;
     border-radius: 20px;
     padding:15px ;
     display: flex;
     justify-content: space-around;
-    align-items:flex-start; 
+    align-items:center; 
     padding: 50px; 
 }
 
-form{
-   display: inline-block;
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
 }
 
+
 #title{
-    background-color: pink;
     display: flex;
-    justify-content:space-evenly;
-    align-items:flex-start;
-    gap:15px;
-     
+    align-items:center;
+    gap:15px; 
 }
 
 .logo{
@@ -79,6 +79,11 @@ button:hover{
 #sign-in:hover{
     transform: translateY(2px);
     border:3px solid blue;
+}
+#forgetPassword{
+    text-decoration: none;
+    color:black;
+    font-weight: bold;
 }
 #forgetPassword:hover{
     cursor: pointer;
